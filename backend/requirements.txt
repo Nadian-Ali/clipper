@@ -1,0 +1,34 @@
+# Core Flask Web Framework
+flask
+flask-cors
+
+# Firebase Authentication and Admin SDK
+firebase-admin
+
+# JWT Token Handling
+pyjwt
+
+# Google Cloud and Vertex AI (for Gemini)
+google-cloud-aiplatform
+vertexai
+google-generativeai
+
+# Computer Vision and Image Processing
+opencv-python
+pillow
+pillow-heif
+numpy
+
+# Data Validation and Models
+pydantic
+
+# Testing Framework
+pytest
+pytest-mock
+pytest-cov
+
+# Security and Utilities
+cryptography
+
+# Development Tools (optional - uncomment if needed)
+# python-dotenv
